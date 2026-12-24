@@ -1,0 +1,65 @@
+# Keep the original report and local review files outside the published work.
+BDD_Final_Report_Group1.pdf
+/private/
+
+# Keep work on the unfinished board out of this project overview.
+pcb-render.jpg
+*.PcbDoc
+*.SchDoc
+*.PrjPcb
+*.kicad_pcb
+*.kicad_sch
+*.brd
+*.Gerber
+*.gbr
+
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+secrets.h
+arduino_secrets.h
+*.pem
+*.key
+
+# Arduino and PlatformIO build outputs
+.pio/
+build/
+*.elf
+*.hex
+*.bin
+*.o
+*.map
+
+# Altium backup and workspace files
+History/
+__Previews/
+*.PrjPcbStructure
+*.PrjPcbVariants.~*
+*.SchDoc.~*
+*.PcbDoc.~*
+*.DsnWrk
+
+# LTspice simulation outputs
+*.raw
+*.op.raw
+*.log
+*.fft
+
+# LaTeX build files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
+*.toc
+
+# Local editor files and temporary copies
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.bak
