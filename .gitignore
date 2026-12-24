@@ -63,3 +63,6 @@ Thumbs.db
 desktop.ini
 ~$*
 *.bak
+
+# Third-party Texas Instruments simulation model
+/simulations/INA128.LIB
