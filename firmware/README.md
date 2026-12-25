@@ -43,6 +43,6 @@ The ESP32 board package supplies `Wire.h` and `driver/ledc.h`. The report does n
 
 ## Verification and limits
 
-The reconstructed source passed ten desktop C++ tests with simulated sensor inputs. These covered stable readings, deviations within the limits, the exact temperature threshold, positive and negative changes on each channel, and a combined event. The tests also checked calibration and alert persistence. An ESP32 build and hardware verification of this transcription are still pending.
+The reconstructed source passed ten desktop C++ tests with simulated sensor inputs. These covered stable readings, deviations within the limits, the exact temperature threshold, positive and negative changes on each channel, and a combined event. The tests also checked calibration and alert persistence. The reconstructed sketch also compiled for ESP32 in Arduino IDE. A repeat test of this copy on the physical prototype is still pending.
 
 The original sketch does not check sensor initialization results or handle invalid readings. The demonstration thresholds have no established clinical interpretation.

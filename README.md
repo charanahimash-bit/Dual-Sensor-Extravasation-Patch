@@ -15,14 +15,19 @@ Can a change in electrical impedance and temperature reveal fluid leaking near a
 
 - **Electrical sensing** — The circuit applies a 50 kHz signal through one pair of electrodes. A separate pair measures the voltage response of the gel.
 - **Temperature sensing** — The prototype also tracks local temperature near the simulated leak.
-- **Monitoring** — The ESP32 records a 60-second baseline and compares subsequent readings with it. An OLED displays the system state and a buzzer signals an alert.
+- **Monitoring** — The ESP32 records a 60-second baseline. If either voltage reading or the temperature moves beyond its threshold, the OLED shows an alert and the buzzer sounds.
 
 ## What we observed
 
 Our team reported a time to alert of **28 ± 2.4 seconds** for a **5.0 mL simulated leak** of saline and hot water in the gel model. The smallest detectable leak remains unknown.
 
-[Explore the LTspice circuits, simulated waveforms and bench results](docs/engineering.md) · [Read the one-page overview (PDF)](docs/BDD-Prototype-Overview.pdf)
+## Project files
+
+- [Engineering notes](docs/engineering.md) include circuit diagrams, simulated waveforms and bench results.
+- [ESP32 firmware](firmware/) contains the Arduino demonstration sketch.
+- [LTspice simulations](simulations/) include the excitation and acquisition circuits.
+- [Project report](docs/report/) and [presentation](docs/Presentation/) cover the design, experiments and limitations.
 
 ## Project status
 
-We tested the breadboard prototype. The custom PCB is still in development, so this repository covers the bench setup and circuit simulations. Clinical performance and electrical safety for patient use have not been established.
+We tested the breadboard prototype. The custom PCB is still in development. Clinical performance and electrical safety for patient use have not been established.
