@@ -31,3 +31,7 @@ Our team reported a time to alert of **28 ± 2.4 seconds** for a **5.0 mL simula
 ## Project status
 
 We tested the breadboard prototype. The custom PCB is still in development. Clinical performance and electrical safety for patient use have not been established.
+
+## Team
+
+**BioCircuit** · Himash B.C. · Denagama M.B. · Isuru N.R.U. · Imantha B.U.A.
